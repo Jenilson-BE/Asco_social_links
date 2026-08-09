@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <meta
+    name="description"
+    content="Connect with Asco Elevator through our official website, WhatsApp, Instagram, YouTube, Facebook, LinkedIn, Justdial and location."
+  />
+
+  <title>Asco Elevator | Official Links</title>
+
+  <style>
+    /* =========================================================
+       ROOT
+    ========================================================= */
+
+    :root {
+      --cyan: #00aeef;
+      --cyan-dark: #008fc7;
+      --cyan-light: #3dcaff;
+
+      --bg: #ffffff;
+      --bg-soft: #f8fcfe;
+
+      --heading: #081521;
+      --text: #334155;
+      --text-secondary: #64748b;
+      --text-muted: #94a3b8;
+
+      --border: #e6edf2;
+    }
+
+    /* =========================================================
+       RESET
+    ========================================================= */
+
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+
+      font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+      color: var(--heading);
+
+      background:
+        radial-gradient(
+          circle at 8% 5%,
+          rgba(0, 174, 239, 0.07),
+          transparent 27%
+        ),
+        radial-gradient(
+          circle at 95% 75%,
+          rgba(0, 174, 239, 0.045),
+          transparent 28%
+        ),
+        linear-gradient(
+          180deg,
+          #ffffff,
+          #fbfdff
+        );
+
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    img,
+    svg {
+      display: block;
+    }
+
+    /* =========================================================
+       BACKGROUND
+    ========================================================= */
+
+    .background {
+      position: fixed;
+      inset: 0;
+
+      z-index: -10;
+
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .grid {
+      position: absolute;
+      inset: 0;
+
+      background-image:
+        linear-gradient(
+          rgba(8, 21, 33, 0.022) 1px,
+          transparent 1px
+        ),
+        linear-gradient(
+          90deg,
+          rgba(8, 21, 33, 0.022) 1px,
+          transparent 1px
+        );
+
+      background-size: 48px 48px;
+
+      mask-image:
+        linear-gradient(
+          to bottom,
+          black,
+          transparent 90%
+        );
+    }
+
+    .glow {
+      position: absolute;
+
+      border-radius: 50%;
+
+      background: var(--cyan);
+
+      filter: blur(100px);
+
+      opacity: 0.055;
+
+      animation:
+        glowFloat 12s ease-in-out infinite alternate;
+    }
+
+    .glow-1 {
+      width: 320px;
+      height: 320px;
+
+      top: -140px;
+      left: -140px;
+    }
+
+    .glow-2 {
+      width: 340px;
+      height: 340px;
+
+      right: -170px;
+      bottom: -130px;
+
+      animation-delay: -5s;
+    }
+
+    @keyframes glowFloat {
+      from {
+        transform:
+          translate3d(0, 0, 0)
+          scale(1);
+      }
+
+      to {
+        transform:
+          translate3d(35px, 40px, 0)
+          scale(1.14);
+      }
+    }
+
+    /* =========================================================
+       SIDE LINES
+    ========================================================= */
+
+    .side-line {
+      position: absolute;
+
+      width: 1px;
+
+      background:
+        linear-gradient(
+          to bottom,
+          transparent,
+          rgba(0, 174, 239, 0.14),
+          transparent
+        );
+    }
+
+    .line-left {
+      left: 8%;
+      top: 3%;
+
+      height: 50vh;
+    }
+
+    .line-right {
+      right: 8%;
+      bottom: 0;
+
+      height: 60vh;
+    }
+
+    /* =========================================================
+       PAGE
+    ========================================================= */
+
+    .page {
+      width: 100%;
+      min-height: 100svh;
+
+      display: flex;
+      justify-content: center;
+
+      padding:
+        max(28px, env(safe-area-inset-top))
+        18px
+        max(28px, env(safe-area-inset-bottom));
+    }
+
+    .container {
+      width: 100%;
+      max-width: 560px;
+
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* =========================================================
+       HEADER
+    ========================================================= */
+
+    .header {
+      width: 100%;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      text-align: center;
+
+      padding-top: 14px;
+
+      margin-bottom: 38px;
+    }
+
+    /* =========================================================
+       LOGO
+    ========================================================= */
+
+    .logo-shell {
+      position: relative;
+
+      width: 140px;
+      height: 140px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      margin-bottom: 30px;
+
+      overflow: hidden;
+
+      border:
+        1px solid rgba(0, 174, 239, 0.36);
+
+      border-radius: 18px;
+
+      background: #ffffff;
+
+      box-shadow:
+        0 18px 40px rgba(15, 23, 42, 0.11),
+        0 0 16px rgba(0, 174, 239, 0.18),
+        0 0 36px rgba(0, 174, 239, 0.12),
+        0 0 70px rgba(0, 174, 239, 0.06);
+
+      animation:
+        logoReveal
+        0.85s
+        cubic-bezier(.22, 1, .36, 1)
+        both,
+
+        logoGlow
+        3.5s
+        ease-in-out
+        infinite;
+    }
+
+    .logo-shell::before {
+      content: "";
+
+      position: absolute;
+
+      z-index: 5;
+
+      top: 0;
+      left: 50%;
+
+      width: 58px;
+      height: 2px;
+
+      transform:
+        translateX(-50%);
+
+      background:
+        linear-gradient(
+          90deg,
+          transparent,
+          var(--cyan),
+          transparent
+        );
+
+      box-shadow:
+        0 0 12px rgba(0, 174, 239, 0.9),
+        0 0 22px rgba(0, 174, 239, 0.4);
+
+      pointer-events: none;
+    }
+
+    .logo-shell img {
+      width: 100%;
+      height: 100%;
+
+      object-fit: cover;
+      object-position: center;
+
+      transform:
+        scale(1.08);
+
+      transition:
+        transform
+        0.45s
+        cubic-bezier(.22, 1, .36, 1);
+    }
+
+    @keyframes logoGlow {
+      0%,
+      100% {
+        box-shadow:
+          0 18px 40px rgba(15, 23, 42, 0.10),
+          0 0 14px rgba(0, 174, 239, 0.14),
+          0 0 32px rgba(0, 174, 239, 0.08),
+          0 0 60px rgba(0, 174, 239, 0.04);
+      }
+
+      50% {
+        box-shadow:
+          0 20px 45px rgba(15, 23, 42, 0.12),
+          0 0 22px rgba(0, 174, 239, 0.28),
+          0 0 44px rgba(0, 174, 239, 0.17),
+          0 0 80px rgba(0, 174, 239, 0.08);
+      }
+    }
+
+    @keyframes logoReveal {
+      from {
+        opacity: 0;
+
+        transform:
+          translateY(-22px)
+          scale(0.92);
+      }
+
+      to {
+        opacity: 1;
+
+        transform:
+          translateY(0)
+          scale(1);
+      }
+    }
+
+    /* =========================================================
+       EYEBROW
+    ========================================================= */
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+
+      gap: 10px;
+
+      margin-bottom: 12px;
+
+      color: var(--cyan-dark);
+
+      font-size: 10px;
+      font-weight: 750;
+
+      letter-spacing: 2px;
+
+      text-transform: uppercase;
+
+      animation:
+        fadeUp 0.7s 0.1s both;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+
+      width: 22px;
+      height: 1px;
+
+      background:
+        linear-gradient(
+          to right,
+          transparent,
+          var(--cyan)
+        );
+    }
+
+    .eyebrow::after {
+      transform:
+        rotate(180deg);
+    }
+
+    /* =========================================================
+       TITLE
+    ========================================================= */
+
+    .title {
+      font-size:
+        clamp(31px, 8vw, 43px);
+
+      line-height: 1.05;
+
+      font-weight: 800;
+
+      letter-spacing: -2px;
+
+      animation:
+        fadeUp 0.7s 0.18s both;
+    }
+
+    .title span {
+      background:
+        linear-gradient(
+          105deg,
+          #081521 5%,
+          #081521 62%,
+          #00aeef 100%
+        );
+
+      -webkit-background-clip: text;
+      background-clip: text;
+
+      color: transparent;
+    }
+
+    /* =========================================================
+       DESCRIPTION
+    ========================================================= */
+
+    .description {
+      width: 100%;
+      max-width: 420px;
+
+      margin-top: 14px;
+
+      color: var(--text-secondary);
+
+      font-size: 13.5px;
+      line-height: 1.75;
+
+      animation:
+        fadeUp 0.7s 0.26s both;
+    }
+
+    .description strong {
+      color: var(--heading);
+
+      font-weight: 650;
+    }
+
+    /* =========================================================
+       LINKS
+    ========================================================= */
+
+    .links {
+      position: relative;
+
+      width: 100%;
+
+      border-top:
+        1px solid var(--border);
+    }
+
+    /* =========================================================
+       SOCIAL LINK
+    ========================================================= */
+
+    .social-link {
+      --platform: 0, 174, 239;
+
+      position: relative;
+
+      width: 100%;
+
+      min-height: 86px;
+
+      display: grid;
+
+      grid-template-columns:
+        54px
+        minmax(0, 1fr)
+        38px;
+
+      align-items: center;
+
+      gap: 15px;
+
+      padding:
+        12px 4px;
+
+      border-bottom:
+        1px solid var(--border);
+
+      opacity: 0;
+
+      transition:
+        padding-left 0.35s cubic-bezier(.22, 1, .36, 1),
+        border-color 0.35s ease;
+
+      animation:
+        linkReveal
+        0.65s
+        cubic-bezier(.22, 1, .36, 1)
+        forwards;
+    }
+
+    .social-link:nth-child(1) {
+      animation-delay: 0.34s;
+    }
+
+    .social-link:nth-child(2) {
+      animation-delay: 0.42s;
+    }
+
+    .social-link:nth-child(3) {
+      animation-delay: 0.50s;
+    }
+
+    .social-link:nth-child(4) {
+      animation-delay: 0.58s;
+    }
+
+    .social-link:nth-child(5) {
+      animation-delay: 0.66s;
+    }
+
+    .social-link:nth-child(6) {
+      animation-delay: 0.74s;
+    }
+
+    .social-link:nth-child(7) {
+      animation-delay: 0.82s;
+    }
+
+    .social-link:nth-child(8) {
+      animation-delay: 0.90s;
+    }
+
+    @keyframes linkReveal {
+      from {
+        opacity: 0;
+
+        transform:
+          translateX(-18px);
+      }
+
+      to {
+        opacity: 1;
+
+        transform:
+          translateX(0);
+      }
+    }
+
+    /* =========================================================
+       ANIMATED BOTTOM LINE
+    ========================================================= */
+
+    .social-link::after {
+      content: "";
+
+      position: absolute;
+
+      left: 0;
+      bottom: -1px;
+
+      width: 0;
+      height: 1px;
+
+      background:
+        linear-gradient(
+          90deg,
+          rgb(var(--platform)),
+          rgba(var(--platform), 0.08)
+        );
+
+      box-shadow:
+        0 0 12px
+        rgba(var(--platform), 0.24);
+
+      transition:
+        width 0.45s
+        cubic-bezier(.22, 1, .36, 1);
+    }
+
+    /* =========================================================
+       ICON
+    ========================================================= */
+
+    .icon-zone {
+      position: relative;
+
+      width: 54px;
+      height: 54px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon-zone::before {
+      content: "";
+
+      position: absolute;
+
+      width: 43px;
+      height: 43px;
+
+      border-radius: 50%;
+
+      border:
+        1px solid rgba(var(--platform), 0.20);
+
+      background:
+        rgba(var(--platform), 0.025);
+
+      transition:
+        transform 0.35s ease,
+        background 0.35s ease,
+        border-color 0.35s ease;
+    }
+
+    .icon-zone::after {
+      content: "";
+
+      position: absolute;
+
+      right: 1px;
+      bottom: 8px;
+
+      width: 5px;
+      height: 5px;
+
+      border-radius: 50%;
+
+      background:
+        rgb(var(--platform));
+
+      box-shadow:
+        0 0 9px
+        rgba(var(--platform), 0.5);
+
+      transition:
+        transform 0.35s ease;
+    }
+
+    .icon-zone svg {
+      position: relative;
+
+      z-index: 2;
+
+      width: 21px;
+      height: 21px;
+
+      color:
+        rgb(var(--platform));
+
+      transition:
+        transform 0.35s
+        cubic-bezier(.22,1,.36,1);
+    }
+
+    /* =========================================================
+       TEXT
+    ========================================================= */
+
+    .link-content {
+      min-width: 0;
+    }
+
+    .link-title {
+      display: block;
+
+      color: var(--heading);
+
+      font-size: 14.5px;
+      font-weight: 700;
+
+      letter-spacing: -0.15px;
+
+      transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+    }
+
+    .link-subtitle {
+      display: block;
+
+      margin-top: 5px;
+
+      color: var(--text-secondary);
+
+      font-size: 11.5px;
+      line-height: 1.45;
+
+      transition:
+        color 0.3s ease;
+    }
+
+    /* =========================================================
+       ARROW
+    ========================================================= */
+
+    .arrow {
+      width: 38px;
+      height: 38px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      color: #94a3b8;
+
+      transition:
+        transform 0.35s cubic-bezier(.22,1,.36,1),
+        color 0.35s ease;
+    }
+
+    .arrow svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    /* =========================================================
+       PLATFORM COLORS
+    ========================================================= */
+
+    .website {
+      --platform: 0, 174, 239;
+    }
+
+    .whatsapp {
+      --platform: 28, 180, 93;
+    }
+
+    .instagram {
+      --platform: 217, 54, 137;
+    }
+
+    .youtube {
+      --platform: 239, 68, 68;
+    }
+
+    .facebook {
+      --platform: 59, 112, 218;
+    }
+
+    .linkedin {
+      --platform: 44, 116, 184;
+    }
+
+    .justdial {
+      --platform: 239, 112, 34;
+    }
+
+    .location {
+      --platform: 0, 174, 239;
+    }
+
+    /* =========================================================
+       HOVER
+    ========================================================= */
+
+    @media (hover: hover) {
+
+      .logo-shell:hover img {
+        transform:
+          scale(1.13);
+      }
+
+      .social-link:hover {
+        padding-left: 10px;
+
+        border-bottom-color:
+          rgba(var(--platform), 0.18);
+      }
+
+      .social-link:hover::after {
+        width: 100%;
+      }
+
+      .social-link:hover .icon-zone::before {
+        transform:
+          scale(1.12);
+
+        background:
+          rgba(var(--platform), 0.065);
+
+        border-color:
+          rgba(var(--platform), 0.40);
+      }
+
+      .social-link:hover .icon-zone::after {
+        transform:
+          scale(1.35);
+      }
+
+      .social-link:hover .icon-zone svg {
+        transform:
+          scale(1.09)
+          rotate(-4deg);
+      }
+
+      .social-link:hover .link-title {
+        color:
+          rgb(var(--platform));
+
+        transform:
+          translateX(3px);
+      }
+
+      .social-link:hover .link-subtitle {
+        color: #526273;
+      }
+
+      .social-link:hover .arrow {
+        transform:
+          translateX(6px);
+
+        color:
+          rgb(var(--platform));
+      }
+    }
+
+    .social-link:active {
+      opacity: 0.7;
+    }
+
+    /* =========================================================
+       BOTTOM
+    ========================================================= */
+
+    .bottom-message {
+      width: 100%;
+
+      display: flex;
+      align-items: flex-start;
+
+      gap: 13px;
+
+      margin-top: 30px;
+
+      animation:
+        fadeUp 0.7s 1s both;
+    }
+
+    .bottom-mark {
+      width: 3px;
+      height: 38px;
+
+      flex-shrink: 0;
+
+      border-radius: 999px;
+
+      background:
+        linear-gradient(
+          to bottom,
+          var(--cyan),
+          rgba(0, 174, 239, 0.08)
+        );
+
+      box-shadow:
+        0 0 12px
+        rgba(0, 174, 239, 0.20);
+    }
+
+    .bottom-message p {
+      max-width: 410px;
+
+      color: var(--text-secondary);
+
+      font-size: 10px;
+      line-height: 1.7;
+
+      letter-spacing: 0.7px;
+
+      text-transform: uppercase;
+    }
+
+    .bottom-message strong {
+      color: var(--cyan-dark);
+
+      font-weight: 700;
+    }
+
+    footer {
+      margin-top: 24px;
+
+      color: #94a3b8;
+
+      font-size: 10px;
+
+      text-align: center;
+
+      letter-spacing: 0.4px;
+
+      animation:
+        fadeUp 0.7s 1.05s both;
+    }
+
+    /* =========================================================
+       COMMON ANIMATION
+    ========================================================= */
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+
+        transform:
+          translateY(16px);
+      }
+
+      to {
+        opacity: 1;
+
+        transform:
+          translateY(0);
+      }
+    }
+
+    /* =========================================================
+       SMALL MOBILE
+    ========================================================= */
+
+    @media (max-width: 370px) {
+
+      .page {
+        padding-left: 13px;
+        padding-right: 13px;
+      }
+
+      .logo-shell {
+        width: 125px;
+        height: 125px;
+
+        border-radius: 16px;
+
+        margin-bottom: 25px;
+      }
+
+      .title {
+        font-size: 28px;
+      }
+
+      .description {
+        font-size: 12.5px;
+      }
+
+      .social-link {
+        grid-template-columns:
+          45px
+          minmax(0, 1fr)
+          28px;
+
+        min-height: 76px;
+
+        gap: 10px;
+      }
+
+      .icon-zone {
+        width: 45px;
+        height: 45px;
+      }
+
+      .icon-zone::before {
+        width: 37px;
+        height: 37px;
+      }
+
+      .icon-zone svg {
+        width: 19px;
+        height: 19px;
+      }
+
+      .link-title {
+        font-size: 13.5px;
+      }
+
+      .link-subtitle {
+        font-size: 10.5px;
+      }
+
+      .arrow {
+        width: 28px;
+        height: 28px;
+      }
+    }
+
+    /* =========================================================
+       TABLET
+    ========================================================= */
+
+    @media (min-width: 700px) {
+
+      .page {
+        padding-top: 55px;
+        padding-bottom: 45px;
+      }
+
+      .container {
+        max-width: 590px;
+      }
+
+      .logo-shell {
+        width: 150px;
+        height: 150px;
+      }
+
+      .title {
+        font-size: 42px;
+      }
+
+      .description {
+        max-width: 450px;
+
+        font-size: 14px;
+      }
+
+      .social-link {
+        grid-template-columns:
+          58px
+          minmax(0, 1fr)
+          42px;
+
+        min-height: 90px;
+
+        padding-top: 14px;
+        padding-bottom: 14px;
+      }
+
+      .icon-zone {
+        width: 56px;
+        height: 56px;
+      }
+
+      .icon-zone::before {
+        width: 44px;
+        height: 44px;
+      }
+
+      .link-title {
+        font-size: 15.5px;
+      }
+
+      .link-subtitle {
+        font-size: 12px;
+      }
+    }
+
+    /* =========================================================
+       DESKTOP
+    ========================================================= */
+
+    @media (min-width: 1100px) {
+
+      .page {
+        padding-top: 65px;
+      }
+
+      .container {
+        max-width: 620px;
+      }
+
+      .social-link {
+        min-height: 92px;
+      }
+    }
+
+    /* =========================================================
+       REDUCED MOTION
+    ========================================================= */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- =======================================================
+       BACKGROUND
+  ======================================================== -->
+
+  <div class="background">
+
+    <div class="grid"></div>
+
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <div class="side-line line-left"></div>
+    <div class="side-line line-right"></div>
+
+  </div>
+
+  <!-- =======================================================
+       PAGE
+  ======================================================== -->
+
+  <main class="page">
+
+    <div class="container">
+
+      <!-- ===================================================
+           HEADER
+      ==================================================== -->
+
+      <header class="header">
+
+        <!-- LOGO -->
+
+        <div class="logo-shell">
+
+          <img
+            src="Asco_logo.jpg"
+            alt="Asco Elevator Logo"
+          />
+
+        </div>
+
+        <!-- EYEBROW -->
+
+        <div class="eyebrow">
+          Official Digital Channels
+        </div>
+
+        <!-- TITLE -->
+
+        <h1 class="title">
+          <span>Asco Elevator</span>
+        </h1>
+
+        <!-- DESCRIPTION -->
+
+        <p class="description">
+
+          Stay connected with
+
+          <strong>
+            Asco Elevator
+          </strong>
+
+          for elevator solutions, installation enquiries,
+          project updates and customer support.
+
+        </p>
+
+      </header>
+
+      <!-- ===================================================
+           LINKS
+      ==================================================== -->
+
+      <section class="links">
+
+        <!-- =================================================
+             WEBSITE
+        ================================================== -->
+
+        <a
+          href="https://ascoelevator.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link website"
+          aria-label="Visit Asco Elevator official website"
+        >
+
+          <div class="icon-zone">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18"></path>
+              <path d="M12 3a15 15 0 0 1 0 18"></path>
+              <path d="M12 3a15 15 0 0 0 0 18"></path>
+            </svg>
+
+          </div>
+
+          <div class="link-content">
+
+            <span class="link-title">
+              Official Website
+            </span>
+
+            <span class="link-subtitle">
+              Explore elevator products, services and solutions
+            </span>
+
+          </div>
+
+          <div class="arrow">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+
+          </div>
+
+        </a>
+
+        <!-- =================================================
+             WHATSAPP
+        ================================================== -->
+
+        <a
+          href="https://wa.me/919445222331"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link whatsapp"
+          aria-label="Contact Asco Elevator on WhatsApp"
+        >
+
+          <div class="icon-zone">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path d="M12.04 2a9.8 9.8 0 0 0-8.42 14.82L2 22l5.34-1.57A9.96 9.96 0 1 0 12.04 2Zm0 17.95a8.1 8.1 0 0 1-4.12-1.12l-.3-.18-3.17.93.94-3.08-.2-.32a8.02 8.02 0 1 1 6.85 3.77Zm4.42-6.03c-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.01-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.51.1.46-.07 1.43-.59 1.63-1.15.2-.57.2-1.05.14-1.15-.06-.1-.22-.16-.46-.28Z"/>
+            </svg>
+
+          </div>
+
+          <div class="link-content">
+
+            <span class="link-title">
+              WhatsApp
+            </span>
+
+            <span class="link-subtitle">
+              Call or message us at +91 94452 22331
+            </span>
+
+          </div>
+
+          <div class="arrow">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+
+          </div>
+
+        </a>
+
+        <!-- =================================================
+             INSTAGRAM
+        ================================================== -->
+
+        <a
+          href="https://instagram.com/ascoelevators/?igshid=ZDdkNTZiNTM="
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link instagram"
+          aria-label="Follow Asco Elevator on Instagram"
+        >
+
+          <div class="icon-zone">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <rect
+                x="3"
+                y="3"
+                width="18"
+                height="18"
+                rx="5"
+              ></rect>
+
+              <circle
+                cx="12"
+                cy="12"
+                r="4"
+              ></circle>
+
+              <circle
+                cx="17.4"
+                cy="6.6"
+                r="1"
+                fill="currentColor"
+                stroke="none"
+              ></circle>
+            </svg>
+
+          </div>
+
+          <div class="link-content">
+
+            <span class="link-title">
+              Instagram
+            </span>
+
+            <span class="link-subtitle">
+              Explore our installations, projects and updates
+            </span>
+
+          </div>
+
+          <div class="arrow">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+
+          </div>
+
+        </a>
+
+        <!-- =================================================
+             YOUTUBE
+        ================================================== -->
+
+        <a
+          href="https://www.youtube.com/@ascoelevator3257"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link youtube"
+          aria-label="Subscribe to Asco Elevator on YouTube"
+        >
+
+          <div class="icon-zone">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/>
+            </svg>
+
+          </div>
+
+          <div class="link-content">
+
+            <span class="link-title">
+              YouTube
+            </span>
+
+            <span class="link-subtitle">
+              Watch elevator showcases, projects and company videos
+            </span>
+
+          </div>
+
+          <div class="arrow">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+
+          </div>
+
+        </a>
+
+        <!-- =================================================
+             FACEBOOK
+        ================================================== -->
+
+        <a
+          href="https://facebook.com/profile.php?id=100090335771848&mibextid=ZbWKwL"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link facebook"
+          aria-label="Follow Asco Elevator on Facebook"
+        >
+
+          <div class="icon-zone">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path d="M13.7 22v-9h3l.45-3.5H13.7V7.27c0-1.01.28-1.7 1.74-1.7h1.86V2.44A25.6 25.6 0 0 0 14.59 2C11.9 2 10.06 3.64 10.06 6.66V9.5H7v3.5h3.06v9h3.64Z"/>
+            </svg>
+
+          </div>
+
+          <div class="link-content">
+
+            <span class="link-title">
+              Facebook
+            </span>
+
+            <span class="link-subtitle">
+              Follow our latest company and project updates
+            </span>
+
+          </div>
+
+          <div class="arrow">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+
+          </div>
+
+        </a>
+
+        <!-- =================================================
+             LINKEDIN
+        ================================================== -->
+
+        <a
+          href="https://www.linkedin.com/in/asco-elevator-485b762a0/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link linkedin"
+          aria-label="Connect with Asco Elevator on LinkedIn"
+        >
+
+          <div class="icon-zone">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path d="M5.34 3.5A2.34 2.34 0 1 1 .66 3.5a2.34 2.34 0 0 1 4.68 0ZM1 8h4.7v15H1V8Zm7.4 0h4.5v2.05h.06c.63-1.2 2.17-2.46 4.47-2.46C22.2 7.59 23 10.73 23 14.8V23h-4.7v-7.27c0-1.74-.03-3.97-2.42-3.97-2.43 0-2.8 1.9-2.8 3.84V23H8.4V8Z"/>
+            </svg>
+
+          </div>
+
+          <div class="link-content">
+
+            <span class="link-title">
+              LinkedIn
+            </span>
+
+            <span class="link-subtitle">
+              Connect with Asco Elevator professionally
+            </span>
+
+          </div>
+
+          <div class="arrow">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+
+          </div>
+
+        </a>
+
+        <!-- =================================================
+             JUSTDIAL
+        ================================================== -->
+
+        <a
+          href="https://www.justdial.com/Chennai/Asco-Elevator-INDIA-Pvt-Ltd-Kovur/044PXX44-XX44-170306121516-T2P6_BZDET?trkid=2003279917"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link justdial"
+          aria-label="View Asco Elevator on Justdial"
+        >
+
+          <div class="icon-zone">
+
+            <!-- directory/list icon -->
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect
+                x="4"
+                y="3"
+                width="16"
+                height="18"
+                rx="3"
+              ></rect>
+
+              <path d="M8 8h8"></path>
+              <path d="M8 12h8"></path>
+              <path d="M8 16h5"></path>
+            </svg>
+
+          </div>
+
+          <div class="link-content">
+
+            <span class="link-title">
+              Justdial
+            </span>
+
+            <span class="link-subtitle">
+              View our business listing and company details
+            </span>
+
+          </div>
+
+          <div class="arrow">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+
+          </div>
+
+        </a>
+
+        <!-- =================================================
+             LOCATION
+        ================================================== -->
+
+        <a
+          href="https://www.justdial.com/Chennai/Asco-Elevator-INDIA-Pvt-Ltd-Kovur/044PXX44-XX44-170306121516-T2P6_BZDET?trkid=2003279917"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link location"
+          aria-label="View Asco Elevator location"
+        >
+
+          <div class="icon-zone">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"
+              ></path>
+
+              <circle
+                cx="12"
+                cy="10"
+                r="2.5"
+              ></circle>
+            </svg>
+
+          </div>
+
+          <div class="link-content">
+
+            <span class="link-title">
+              Our Location
+            </span>
+
+            <span class="link-subtitle">
+              Find and visit Asco Elevator in Chennai
+            </span>
+
+          </div>
+
+          <div class="arrow">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+
+          </div>
+
+        </a>
+
+      </section>
+
+      <!-- ===================================================
+           BOTTOM MESSAGE
+      ==================================================== -->
+
+      <div class="bottom-message">
+
+        <div class="bottom-mark"></div>
+
+        <p>
+          Engineering dependable vertical mobility with
+          <strong>
+            safety, precision and innovation.
+          </strong>
+        </p>
+
+      </div>
+
+      <!-- ===================================================
+           FOOTER
+      ==================================================== -->
+
+      <footer>
+        © 2026 Asco Elevator. All Rights Reserved.
+      </footer>
+
+    </div>
+
+  </main>
+
+</body>
+</html>
